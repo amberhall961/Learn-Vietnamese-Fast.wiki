@@ -24,7 +24,7 @@ Regardless of that, there are various Dos to any Vietnamese language learner as 
 
 As a learner, in order to learn Vietnamese language you have to push yourself to improve vocabularies through the naming some of the objects or maybe you can do a rehearsal with your friends trying to express yourself et cetera.
 
-**Friends **
+**Friends**
 
 Another way of learning Vietnamese language is to use find friends through social media. Chatting with your friends through Facebook, Twitter, LinkedIn, whatsapp et cetera will help you to correct some mistakes in there whenever happen hence will help to learn Vietnamese fast 
 
